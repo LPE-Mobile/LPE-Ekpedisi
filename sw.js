@@ -1,5 +1,5 @@
-const CACHE='expedisi-bangrizal-v33';
-const ASSETS=['./','./index.html','./manifest.json','./LPE%E2%80%99ekspedisi%20Speed%20Delivery%20Logo.ico'];
+const CACHE='expedisi-bangrizal-v34';
+const ASSETS=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
 });
