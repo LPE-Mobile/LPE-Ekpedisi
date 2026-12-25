@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "LPE Ekpedisi",
-  "short_name": "LPE Ekpedisi",
+  "name": "LPE Gaspos",
+  "short_name": "LPE Gaspos",
   "description": "Aplikasi operasional LPE Ekspedisi dengan sinkronisasi database online.",
   "start_url": "./",
   "scope": "./",
